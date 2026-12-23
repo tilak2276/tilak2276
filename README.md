@@ -1,352 +1,118 @@
 <div align="center">
 
-<img src="hero.svg" width="100%" alt="TILAK.OS — Full-Stack Developer System" />
+<img src="banner.svg" width="100%" alt="Balyam Tilak — Full-Stack Developer" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=800&lines=Full-Stack+MERN+Developer.;Interactive+UI+%26+3D+Web+Builder.;REST+API+%26+Backend+Engineer.;Turning+ideas+into+working+software.;Welcome+to+TILAK.OS." alt="Typing SVG" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=FF334B)](https://www.linkedin.com/in/tilakbalyam/)
+[![Email](https://img.shields.io/badge/tilak2276%40gmail.com-0A0A0C?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=24242B)](mailto:tilak2276@gmail.com)
+[![GitHub](https://img.shields.io/badge/%40tilak2276-0A0A0C?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=24242B)](https://github.com/tilak2276)
+
+</div>
 
 <br/>
 
-<img src="divider.svg" width="100%" alt="" />
+I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clean, reliable web applications end to end — from responsive React interfaces and interactive 3D scenes to hardened Node.js APIs and MongoDB data models.
 
-</div>
+| Focus | Primary Stack | Flagship Project | Status |
+| :--- | :--- | :--- | :--- |
+| Full-Stack Web | MongoDB · Express · React · Node.js | [Prescripto](https://github.com/tilak2276/Prescripto) | Open to opportunities |
 
-# `TILAK.OS`
+<br/>
 
-```text
-> boot TILAK.OS
+<img src="rule.svg" width="100%" alt="" />
 
-Initializing frontend engine ............ OK
-Loading Node / Express API layer ........ OK
-Connecting MongoDB cluster .............. OK
-Mounting Three.js & UI modules .......... OK
-Starting Docker dev environment ......... OK
+### Selected Work
 
-SYSTEM READY.
-```
-
----
-
-## `> whoami`
-
-```text
-NAME            Balyam Tilak
-HANDLE          @tilak2276 (he/him)
-FOCUS           Full-Stack Web Development (MERN)
-INTERESTS       Clean APIs · Interactive 3D Web · System Reliability
-STATUS          Open to opportunities · Building & Shipping
-```
-
-```text
-CORE DISCIPLINES. ONE STACK.
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-FRONTEND DEV         → React, Tailwind CSS, Vite, responsive UX
-BACKEND & APIs       → Node.js, Express, JWT auth, OpenAPI / Swagger
-DATABASE & CLOUD     → MongoDB, Mongoose, Cloudinary, Stripe, Razorpay
-CREATIVE WEB         → Three.js, Framer Motion, styled-components
-
-Mindset      Builder · Problem Solver · Continuous Learner
-Status       Building. Learning. Shipping.
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
-> **I build full-stack web apps end to end — from clean interfaces to reliable APIs and databases.**
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> system.dashboard`
-
-<div align="center">
-
-<img src="dashboard.svg" width="100%" alt="TILAK.OS System Dashboard" />
-
-</div>
+<table width="100%" border="0" cellpadding="0" cellspacing="12">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tilak2276/Prescripto">
+        <img src="card-prescripto.svg" width="100%" alt="Prescripto — Full-Stack MERN Doctor Appointment Platform" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tilak2276/My-Portfolio">
+        <img src="card-portfolio.svg" width="100%" alt="My-Portfolio — 3D Interactive Developer Portfolio" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>Dashboard as text</b></summary>
-
-```text
-FRONTEND ENGINE ............... ONLINE
-BACKEND & REST APIs ........... ONLINE
-DATABASE (MONGODB) ............ ONLINE
-DOCKER & DEPLOYMENT ........... ACTIVE
-CREATIVE 3D WEB ............... ONLINE
-
-CURIOSITY ..................... 100%
-LEARNING RATE ................. ∞
-BUILD MODE .................... ACTIVE
-
-CURRENT OBJECTIVE:
-Build clean, resilient, real-world software that ships.
-```
-
-</details>
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> capabilities`
-
-### 💻 Full-Stack Web Development
-
-```text
-Frontend    React · Vite · Tailwind CSS · React Router · Axios · styled-components
-Backend     Node.js (ESM) · Express.js · REST APIs · Swagger / OpenAPI 3.0
-Database    MongoDB · Mongoose · Atomic Updates & Data Modeling
-Security    JWT · bcrypt · Input Validation · Rate Limiting · Security Headers
-```
-
-### 🎨 Interactive & Creative Web
-
-```text
-3D & Motion  Three.js (@react-three/fiber, @react-three/drei) · Framer Motion
-UI Craft     Responsive layouts · SVG Analytics · Loading Skeletons · Accessibility
-```
-
-### ⚙️ Cloud, Payments & Tooling
-
-```text
-Integrations Cloudinary · Stripe · Razorpay · EmailJS
-DevOps       Docker · Docker Compose · Git · GitHub · Vercel
-Testing      Node built-in test runner (node --test)
-```
-
----
-
-## `> tech.stack`
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,html,css" alt="Languages" />
-
-**Frontend & Creative Web**
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,styledcomponents" alt="Frontend" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend and Database" />
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel" alt="Tools" />
-
-</div>
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> architecture`
-
-<div align="center">
-
-```text
-                     ┌─────────────────────┐
-                     │        USER         │
-                     └──────────┬──────────┘
-                                ↓
-          ┌─────────────────────────────────────────┐
-          │             CLIENT LAYER                │
-          │     React · Vite · Tailwind · Three.js  │
-          └──────────────────────┬──────────────────┘
-                                 ↓
-          ┌─────────────────────────────────────────┐
-          │               API LAYER                 │
-          │  Node.js · Express · JWT · Validation   │
-          │      Rate Limiting · Swagger Docs       │
-          └──────────────────────┬──────────────────┘
-                                 ↓
-          ┌─────────────────────────────────────────┐
-          │              DATA & CLOUD               │
-          │  MongoDB · Cloudinary · Stripe/Razorpay │
-          └──────────────────────┬──────────────────┘
-                                 ↓
-                     ┌─────────────────────┐
-                     │       DOCKER        │
-                     │   Containerized App │
-                     └─────────────────────┘
-```
-
-</div>
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> mission.control`
-
-### `MC-001 · Prescripto`
-
-<details open>
-<summary><b>Full-Stack Doctor Appointment Booking Platform</b> · <a href="https://github.com/tilak2276/Prescripto">Repo</a> · Status: SHIPPED</summary>
-
-```text
-OBJECTIVE
-End-to-end healthcare booking platform with three dedicated apps:
-Patient Portal, Admin & Doctor Dashboard, and hardened REST API.
-
-CORE SYSTEMS
-Atomic MongoDB slot booking (prevents double-booking race conditions)
-Role-based JWT auth (Patient / Doctor / Admin) + bcrypt + rate limiter
-Smart Symptom Finder triage modal & printable PDF receipts
-SVG analytics dashboards, CSV export, live search & pagination
-Stripe & Razorpay payments with lazy initialization + Cloudinary uploads
-OpenAPI 3.0 spec & Swagger UI (/api-docs) + Docker Compose + Node tests
-
-STACK
-React 18 · Vite · Tailwind CSS · Node.js · Express · MongoDB · Docker
-
-STATUS
-Shipped & actively polished
-```
-
-</details>
-
----
-
-### `MC-002 · My-Portfolio`
-
-<details>
-<summary><b>3D Interactive Developer Portfolio</b> · <a href="https://github.com/tilak2276/My-Portfolio">Repo</a> · Status: SHIPPED</summary>
-
-```text
-OBJECTIVE
-Personal portfolio experience featuring interactive 3D visuals,
-smooth animations, and a working contact workflow.
-
-CORE SYSTEMS
-Stylized 3D planet scene with @react-three/fiber & @react-three/drei
-Scroll and layout transitions via Framer Motion
-Modular component styling with styled-components
-EmailJS contact form integration
-
-STACK
-React · Three.js · Framer Motion · styled-components · EmailJS
-
-STATUS
-Live & evolving
-```
-
-</details>
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> currently.building`
-
-```text
-┌─────────────────────────────────────────────────┐
-│                CURRENT MISSION                  │
-├─────────────────────────────────────────────────┤
-│  → Hardening full-stack MERN architecture       │
-│  → Exploring Docker & production deployments    │
-│  → Sharpening JavaScript & system design        │
-│  → Building more real-world end-to-end apps     │
-└─────────────────────────────────────────────────┘
-```
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> operating.principles`
-
-```text
-BUILD        >  CONSUME
-SHIP         >  OVERTHINK
-UNDERSTAND   >  MEMORIZE
-CLEAN CODE   >  CLEVER HACKS
-
-IDEA → PROTOTYPE → PRODUCTION → ITERATE
-```
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> system.analytics`
-
-<div align="center">
-
-<img
-  src="https://streak-stats.demolab.com/?user=tilak2276&theme=dark&hide_border=true&background=050608&ring=00E5FF&fire=FF2E55&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=9AA4BC"
-  width="495"
-  alt="GitHub Contribution Streak"
-/>
-
-</div>
-
-> **Code is the output. Consistency is the engine.**
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> console`
-
-```text
-> help
-
-AVAILABLE COMMANDS
-
-whoami       → display identity
-skills       → display capabilities
-projects     → display mission control
-stack        → display technology stack
-contact      → open transmission links
-coffee       → check system fuel
-```
-
-```text
-> coffee
-
-CRITICAL.
-Always.
-```
-
----
-
-<img src="divider.svg" width="100%" alt="" />
-
-## `> transmission.contact`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-050608?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tilak2276)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/tilakbalyam/)
-[![Email](https://img.shields.io/badge/EMAIL-FF2E55?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tilak2276@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-```text
-SYSTEM STATUS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-FRONTEND ENGINE ......... OPERATIONAL
-BACKEND ENGINE .......... OPERATIONAL
-DATABASE ENGINE ......... OPERATIONAL
-BUILD ENGINE ............ ACTIVE
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-> No finish line detected.
-```
+<summary><b>More details on Prescripto</b></summary>
 
 <br/>
 
-<sub>See you in the next commit.</sub>
+- **Atomic slot booking** using MongoDB `findOneAndUpdate` to prevent double-booking race conditions, with automatic slot release on patient, doctor, or admin cancellation
+- **Role-based auth & hardening** — JWT with 7-day expiry (`authUser`, `authDoctor`, `authAdmin`), bcrypt hashing, custom security headers, sliding-window rate limiting, and centralized error handling
+- **Payments, media & docs** — lazy-initialized Stripe & Razorpay clients, Cloudinary image uploads, OpenAPI 3.0 spec with Swagger UI at `/api-docs`, printable PDF receipts, SVG analytics dashboards, Docker Compose, and a `node --test` suite
 
+</details>
+
+<br/>
+
+<img src="rule.svg" width="100%" alt="" />
+
+### Toolbox
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript (ES6+), HTML5, CSS3 |
+| **Frontend** | React 18, Vite, Tailwind CSS, React Router, Axios, styled-components |
+| **3D & Motion** | Three.js, `@react-three/fiber`, `@react-three/drei`, Framer Motion |
+| **Backend & APIs** | Node.js (ESM), Express 4, REST APIs, JWT, bcrypt, OpenAPI 3.0 / Swagger |
+| **Data & Integrations** | MongoDB, Mongoose, Cloudinary, Stripe, Razorpay, EmailJS |
+| **Tooling & Infra** | Docker, Docker Compose, Git, GitHub, Vercel, Postman, `node --test` |
+
+<div align="center">
+<br/>
+<img src="https://skillicons.dev/icons?i=js,react,vite,tailwind,threejs,nodejs,express,mongodb,docker,git,vercel,postman&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br/>
+
+<img src="rule.svg" width="100%" alt="" />
+
+### Right Now
+
+- Strengthening **backend architecture** — cleaner validation, idempotent scripts, and containerized workflows with Docker
+- Polishing **UI craft** — responsive layouts, loading states, and subtle motion that stays out of the user's way
+- Building **real-world end-to-end projects** instead of isolated tutorials
+
+<br/>
+
+<img src="rule.svg" width="100%" alt="" />
+
+### Activity
+
+<div align="center">
+
+<table border="0" cellpadding="0" cellspacing="8">
+  <tr>
+    <td>
+      <img
+        height="165"
+        src="https://github-readme-stats.vercel.app/api?username=tilak2276&show_icons=true&bg_color=0a0a0c&title_color=fafafa&text_color=a1a1aa&icon_color=ff334b&border_color=24242b&hide_border=false&rank_icon=github"
+        alt="Balyam Tilak's GitHub stats"
+      />
+    </td>
+    <td>
+      <img
+        height="165"
+        src="https://streak-stats.demolab.com/?user=tilak2276&theme=dark&background=0A0A0C&border=24242B&ring=FF334B&fire=FF334B&currStreakLabel=FAFAFA&sideLabels=A1A1AA&dates=71717A"
+        alt="Balyam Tilak's GitHub streak"
+      />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="rule.svg" width="100%" alt="" />
+
+<div align="center">
+<sub><b>Balyam Tilak</b> · Always happy to chat about full-stack engineering, MERN apps, or interesting collaborations · <a href="mailto:tilak2276@gmail.com">tilak2276@gmail.com</a></sub>
 </div>
