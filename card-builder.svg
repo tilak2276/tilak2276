@@ -1,0 +1,43 @@
+<svg width="460" height="210" viewBox="0 0 460 210" xmlns="http://www.w3.org/2000/svg">
+  <rect width="460" height="210" rx="12" fill="#0D0D10" stroke="#24242B" stroke-width="1.5"/>
+  <!-- Top crimson bar -->
+  <rect x="0" y="0" width="96" height="3.5" rx="1.5" fill="#FF334B"/>
+
+  <text x="26" y="38" font-family="'Consolas','Courier New',monospace" font-size="11" fill="#FF334B" letter-spacing="2">
+    01  ·  AI WEBSITE BUILDER
+  </text>
+  <text x="434" y="38" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="12" fill="#71717A">
+    ↗
+  </text>
+
+  <text x="26" y="76" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#FAFAFA">
+    BuilderAI
+  </text>
+
+  <text x="26" y="106" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A1A1AA">
+    Prompt-to-React builder with Babel AST self-healing,
+  </text>
+  <text x="26" y="126" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A1A1AA">
+    real-time SSE streaming, version diffs &amp; rollback.
+  </text>
+
+  <line x1="26" y1="148" x2="434" y2="148" stroke="#1E1E24" stroke-width="1"/>
+
+  <!-- Mini tags -->
+  <g font-family="'Consolas','Courier New',monospace" font-size="10.5" fill="#D4D4D8">
+    <rect x="26" y="164" width="58" height="24" rx="5" fill="#16161C" stroke="#272730"/>
+    <text x="55" y="180" text-anchor="middle">React</text>
+
+    <rect x="92" y="164" width="82" height="24" rx="5" fill="#16161C" stroke="#272730"/>
+    <text x="133" y="180" text-anchor="middle">Express 5</text>
+
+    <rect x="182" y="164" width="82" height="24" rx="5" fill="#16161C" stroke="#272730"/>
+    <text x="223" y="180" text-anchor="middle">Babel AST</text>
+
+    <rect x="272" y="164" width="48" height="24" rx="5" fill="#16161C" stroke="#272730"/>
+    <text x="296" y="180" text-anchor="middle">SSE</text>
+
+    <rect x="328" y="164" width="76" height="24" rx="5" fill="#16161C" stroke="#272730"/>
+    <text x="366" y="180" text-anchor="middle">MongoDB</text>
+  </g>
+</svg>

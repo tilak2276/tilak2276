@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Balyam Tilak — Full-Stack Developer" />
+<img src="banner.svg" width="100%" alt="Balyam Tilak — Full-Stack & AI Developer" />
 
 <br/>
 
@@ -12,11 +12,11 @@
 
 <br/>
 
-I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clean, reliable web applications end to end — from responsive React interfaces and interactive 3D scenes to hardened Node.js APIs and MongoDB data models.
+I'm **Balyam Tilak**, a full-stack JavaScript developer building reliable web and AI-powered applications end to end — from responsive React interfaces to hardened Node.js APIs, streaming LLM/RAG pipelines, and MongoDB data models.
 
-| Focus | Primary Stack | Flagship Project | Status |
+| Focus | Primary Stack | Featured Work | Status |
 | :--- | :--- | :--- | :--- |
-| Full-Stack Web | MongoDB · Express · React · Node.js | [Prescripto](https://github.com/tilak2276/Prescripto) | Open to opportunities |
+| Full-Stack & AI Web | MERN · SSE · RAG · AST Tooling | [BuilderAI](https://github.com/tilak2276/Builder) · [SourceQuery](https://github.com/tilak2276/SourceQuery) · [Prescripto](https://github.com/tilak2276/Prescripto) | Open to opportunities |
 
 <br/>
 
@@ -27,26 +27,48 @@ I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clea
 <table width="100%" border="0" cellpadding="0" cellspacing="12">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/tilak2276/Prescripto">
-        <img src="card-prescripto.svg" width="100%" alt="Prescripto — Full-Stack MERN Doctor Appointment Platform" />
+      <a href="https://github.com/tilak2276/Builder">
+        <img src="card-builder.svg" width="100%" alt="BuilderAI — Full-Stack AI Website Builder" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/tilak2276/My-Portfolio">
-        <img src="card-portfolio.svg" width="100%" alt="My-Portfolio — 3D Interactive Developer Portfolio" />
+      <a href="https://github.com/tilak2276/SourceQuery">
+        <img src="card-sourcequery.svg" width="100%" alt="SourceQuery — Local-First RAG & Live GitHub Q&A" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/tilak2276/Prescripto">
+        <img src="card-prescripto.svg" width="50%" alt="Prescripto — Full-Stack MERN Doctor Appointment Platform" />
       </a>
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <sub><b>Live demos:</b> <a href="https://builder-six-fawn.vercel.app">BuilderAI ↗</a> · <a href="https://prescripto-psi-orpin.vercel.app">Prescripto ↗</a></sub>
+</p>
+
 <details>
-<summary><b>More details on Prescripto</b></summary>
+<summary><b>Engineering highlights across flagship projects</b></summary>
 
 <br/>
 
+**BuilderAI** ([repo](https://github.com/tilak2276/Builder) · [live](https://builder-six-fawn.vercel.app))
+- **AST-validated codegen & self-healing** — checks every generated JS/JSX file with `@babel/parser`, feeding exact line/column errors back to the LLM for targeted auto-repair (up to 2 attempts)
+- **JSX-aware void-element scanner** — fixed regex corruption on arrow functions (`=>` → `= />`) by tracking brace depth, strings, template literals, and comments
+- **Streaming, versioning & safety** — real-time SSE build events with `AbortController` cancellation, 25-snapshot version diffs and one-click rollback, Helmet + Zod + hourly rate limiting, `GenerationLog` telemetry, runnable Vite ZIP export, and GitHub Actions CI
+
+**SourceQuery / Grounded** ([repo](https://github.com/tilak2276/SourceQuery))
+- **Dual-mode RAG** — local PDF/TXT/MD indexing (`Xenova/all-MiniLM-L6-v2` embeddings, SHA-256 deduplication, Atlas `$vectorSearch` with cosine fallback) plus zero-clone live GitHub repository Q&A with clickable line-range citations
+- **Endless Interview Mode** — grounded mock interviews (`Foundations` / `Intermediate` / `Senior`) with `0–10` grading, probing follow-ups, and model answers
+- **Multi-provider & tested** — switches between Gemini/OpenAI-compatible, Ollama, and Anthropic via env config; `crypto.scrypt` auth with `httpOnly` sessions, live Pipeline Inspector over SSE, and 25 `node --test` unit tests
+
+**Prescripto** ([repo](https://github.com/tilak2276/Prescripto) · [live](https://prescripto-psi-orpin.vercel.app))
 - **Atomic slot booking** using MongoDB `findOneAndUpdate` to prevent double-booking race conditions, with automatic slot release on patient, doctor, or admin cancellation
 - **Role-based auth & hardening** — JWT with 7-day expiry (`authUser`, `authDoctor`, `authAdmin`), bcrypt hashing, custom security headers, sliding-window rate limiting, and centralized error handling
-- **Payments, media & docs** — lazy-initialized Stripe & Razorpay clients, Cloudinary image uploads, OpenAPI 3.0 spec with Swagger UI at `/api-docs`, printable PDF receipts, SVG analytics dashboards, Docker Compose, and a `node --test` suite
+- **Payments, media & docs** — lazy-initialized Stripe & Razorpay clients, Cloudinary uploads, OpenAPI 3.0 spec with Swagger UI at `/api-docs`, printable PDF receipts, SVG analytics dashboards, Docker Compose, and a `node --test` suite
 
 </details>
 
@@ -59,15 +81,15 @@ I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clea
 | Layer | Technologies |
 | :--- | :--- |
 | **Languages** | JavaScript (ES6+), HTML5, CSS3 |
-| **Frontend** | React 18, Vite, Tailwind CSS, React Router, Axios, styled-components |
-| **3D & Motion** | Three.js, `@react-three/fiber`, `@react-three/drei`, Framer Motion |
-| **Backend & APIs** | Node.js (ESM), Express 4, REST APIs, JWT, bcrypt, OpenAPI 3.0 / Swagger |
-| **Data & Integrations** | MongoDB, Mongoose, Cloudinary, Stripe, Razorpay, EmailJS |
-| **Tooling & Infra** | Docker, Docker Compose, Git, GitHub, Vercel, Postman, `node --test` |
+| **Frontend** | React 18, Vite, Tailwind CSS, React Router, Axios, Sandpack |
+| **Backend & APIs** | Node.js (ESM), Express 4 / 5, REST APIs, SSE Streaming, Zod, Helmet, JWT, bcrypt / `crypto.scrypt`, OpenAPI 3.0 |
+| **AI & RAG** | OpenRouter, Gemini / Ollama / Anthropic APIs, `Xenova/all-MiniLM-L6-v2`, Atlas `$vectorSearch`, `@babel/parser` AST |
+| **Data & Integrations** | MongoDB, Mongoose, Cloudinary, Stripe, Razorpay |
+| **Tooling & CI** | Docker, Docker Compose, Git, GitHub Actions, Vercel, Postman, `node --test` |
 
 <div align="center">
 <br/>
-<img src="https://skillicons.dev/icons?i=js,react,vite,tailwind,threejs,nodejs,express,mongodb,docker,git,vercel,postman&theme=dark" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=js,react,vite,tailwind,nodejs,express,mongodb,docker,git,githubactions,vercel,postman&theme=dark" alt="Tech Stack Icons" />
 </div>
 
 <br/>
@@ -76,9 +98,9 @@ I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clea
 
 ### Right Now
 
-- Strengthening **backend architecture** — cleaner validation, idempotent scripts, and containerized workflows with Docker
-- Polishing **UI craft** — responsive layouts, loading states, and subtle motion that stays out of the user's way
-- Building **real-world end-to-end projects** instead of isolated tutorials
+- Building **AI-powered developer tools & RAG workflows** — AST self-healing, grounded retrieval, and inspectable streaming pipelines
+- Strengthening **backend reliability** — strict validation, rate limiting, automated `node --test` suites, and GitHub Actions CI
+- Polishing **UI craft** — responsive layouts, clear loading/error states, and subtle motion that stays out of the user's way
 
 <br/>
 
@@ -93,7 +115,7 @@ I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clea
     <td>
       <img
         height="165"
-        src="https://github-readme-stats.vercel.app/api?username=tilak2276&show_icons=true&bg_color=0a0a0c&title_color=fafafa&text_color=a1a1aa&icon_color=ff334b&border_color=24242b&hide_border=false&rank_icon=github"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tilak2276&theme=github_dark"
         alt="Balyam Tilak's GitHub stats"
       />
     </td>
@@ -114,5 +136,5 @@ I'm **Balyam Tilak**, a full-stack JavaScript developer focused on shipping clea
 <img src="rule.svg" width="100%" alt="" />
 
 <div align="center">
-<sub><b>Balyam Tilak</b> · Always happy to chat about full-stack engineering, MERN apps, or interesting collaborations · <a href="mailto:tilak2276@gmail.com">tilak2276@gmail.com</a></sub>
+<sub><b>Balyam Tilak</b> · Always happy to chat about full-stack engineering, AI/RAG apps, or interesting collaborations · <a href="mailto:tilak2276@gmail.com">tilak2276@gmail.com</a></sub>
 </div>
